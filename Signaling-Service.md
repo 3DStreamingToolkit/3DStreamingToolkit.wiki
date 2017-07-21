@@ -13,6 +13,8 @@ By default server will run on port 3000. Set environment variable PORT to change
 
 ## Deploy to Azure
 
+[Deploy To Azure](https://deploy.azure.com/?repository=https://github.com/bengreenier/signaling-server/tree/master#/form/setup)
+
 Azure Web Apps provides a highly scalable, self-patching web hosting service. This [quickstart](https://docs.microsoft.com/en-us/azure/app-service-web/app-service-web-get-started-nodejs) shows how to deploy a Node.js app to Azure Web Apps.
 
 Set environment variable (application setting) WEBSITE_NODE_DEFAULT_VERSION to "8.0.0".
