@@ -7,7 +7,7 @@
 ## SDK
 [[Prerequisites]]
 
-[[Downloads]]
+[[SDK Install - Build]]
 
 [[Build SDK]]
 
