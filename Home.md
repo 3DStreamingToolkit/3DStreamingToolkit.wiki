@@ -20,11 +20,13 @@
 
 ## Samples
 
-[[Sample Desktop Client]]
+[[Desktop Client]]
 
-[[Sample DirectX Spinning Cube Server]]
+[[Unity Hololens Client]]
 
-[[Sample DirectX Multithreaded Server]]
+[[DirectX Spinning Cube Server]]
 
-[[Sample Unity Fractal Server]]
+[[DirectX Multithreaded Server]]
+
+[[Unity Fractal Server]]
 
