@@ -1,0 +1,1 @@
+Instructions for building and executing Sample Desktop Client
