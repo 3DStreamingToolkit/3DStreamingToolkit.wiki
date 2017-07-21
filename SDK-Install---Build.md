@@ -12,13 +12,13 @@ After cloning this repository, run  .\setup.cmd  before opening the Project/Solu
 
 This will install and configure the following:
 
-    •32bit and 64bit Debug, Release, Exes, Dlls and PDBs from this commit [Chromium m58 release](https://chromium.googlesource.com/chromium/src/+/2b7c19d3)
+•32bit and 64bit Debug, Release, Exes, Dlls and PDBs from this commit [Chromium m58 release](https://chromium.googlesource.com/chromium/src/+/2b7c19d3)
 
-    •[This patch](https://github.com/CatalystCode/3dtoolkit/blob/master/.%5CWebRTCLibs%5Cnvencoder.patch) will be applied to the above
+•[This patch](https://github.com/CatalystCode/3dtoolkit/blob/master/.%5CWebRTCLibs%5Cnvencoder.patch) will be applied to the above
 
-    •32bit and 64bit Debug and Release libraries for DirectX Toolkit
+•32bit and 64bit Debug and Release libraries for DirectX Toolkit
 
-    •[WebRTC-UWP M54](https://github.com/webrtc-uwp/webrtc-uwp-sdk) synced release for UWP-based clients (Hololens)
+•[WebRTC-UWP M54](https://github.com/webrtc-uwp/webrtc-uwp-sdk) synced release for UWP-based clients (Hololens)
 
 
 >Note: We can't currently use the [directxtk nuget](https://www.nuget.org/packages?q=directxtk) because they don't provide static linking targets for release builds.
