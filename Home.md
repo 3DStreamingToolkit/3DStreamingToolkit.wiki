@@ -9,8 +9,6 @@
 
 [[SDK Install - Build]]
 
-[[Build SDK]]
-
 [[Build WebRTC Libraries]]
 
 ## Services Setup
