@@ -1,0 +1,1 @@
+Instructions for configuring JSON setup files
