@@ -13,7 +13,7 @@
 ## Services Setup
 [[Signaling Service]]
 
-[[TURN/STUN Service]]
+[[TURN Service]]
 
 [[JSON Config Files]]
 
