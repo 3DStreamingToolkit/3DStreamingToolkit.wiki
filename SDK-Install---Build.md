@@ -12,7 +12,7 @@ After cloning this repository, run  .\setup.cmd  before opening the Project/Solu
 
 This will install and configure the following:
 
-*32bit and 64bit Debug, Release, Exes, Dlls and PDBs from this commit [Chromium m58 release](https://chromium.googlesource.com/chromium/src/+/2b7c19d3)
+* 32bit and 64bit Debug, Release, Exes, Dlls and PDBs from this commit [Chromium m58 release](https://chromium.googlesource.com/chromium/src/+/2b7c19d3)
 
 * [This patch](https://github.com/CatalystCode/3dtoolkit/blob/master/.%5CWebRTCLibs%5Cnvencoder.patch) will be applied to the above
 
