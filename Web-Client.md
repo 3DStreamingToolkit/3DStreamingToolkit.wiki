@@ -1,1 +1,1 @@
-Web Client
+Instructions for deploying and executing Sample Web Client
