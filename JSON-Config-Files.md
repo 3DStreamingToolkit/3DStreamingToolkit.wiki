@@ -1,5 +1,7 @@
 # WebRTC Configuration (webrtcConfig.json)
 
+3DToolkit's sample server and client applications make use of an external JSON configuration file (webrtcConfig.json) to manage the connections to the Signaling and TURN services.  Below is an example webrtcConfig.json file.  This file contains placeholders for server addresses and login credentials from your server setup.  This file should be placed in your executable directory.
+
     {
       "iceConfiguration": "relay",
       "turnServer": {
@@ -14,6 +16,8 @@
 
 
 # NVEncode Configuration (nvEncConfig.json)
+
+3DToolkit's sample server applications make use of an external JSON configuration file (nvEncConfig.json) to manage the settings used for video encoding.  Below is an example nvEncConfig.json file. This file should be placed in your executable directory.
 
     {
       "useSoftwareEncoding": false,
