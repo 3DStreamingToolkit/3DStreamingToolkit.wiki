@@ -14,6 +14,50 @@
       "heartbeat": 5000
     }
 
+## WebRTCConfig Extensions
+
+These additional snippets of configuration enable features, and can be appended to the above configuration to configure and leverage these features.
+
+### Client authentication
+
+> Note: Not yet landed on master. See [the pr](https://github.com/CatalystCode/3dtoolkit/pull/63).
+
+> Note: this config is only valid in client implementations.
+
+```
+"authentication": {
+    "codeUri": "<url to an oauth24d code provider>",
+    "pollUri": "<url to an oauth24d code provider polling endpoint>"
+}
+```
+
+This configuration is only valid for client implementations, as it requires interactive login on behalf of a user. We'll cover what a oauth24d provider implementation should look like in the wiki, but in the meantime it is effectively an authentication service like https://developers.google.com/identity/protocols/OAuth2ForDevices
+
+### Server authentication
+
+> Note: Not yet landed on master. See [the pr](https://github.com/CatalystCode/3dtoolkit/pull/63).
+
+> Note: this config is only valid in server implementations.
+
+```
+"authentication": {
+    "authority": "<an oauth2 authority uri, tested against aadv1>",
+    "resource": "<the oauth2 resource, commonly the same as clientId>",
+    "clientId": "<the oauth2 authority application id>",
+    "clientSecret": "<the oauth2 authority application secret>"
+}
+```
+
+This configuration is only valid for server implementations, as it does not require interactive login, and is authenticated on behalf of an application, not a user. We'll cover how to create and configure this type of authentication identity in the wiki, but in the meantime it is effectively an aadv1 application, like https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-protocols-oauth-service-to-service
+
+### Temporary turn credentials
+
+```
+"turnServer": {
+    "provider":"<url to an endpoint that serves json containing a username/password>"
+}
+```
+Which enables temporary turn credential retrieval (and has a dependency on authentication, and therefore the authentication config values). The expectation is that such a provider endpoint should be secured.
 
 # NVEncode Configuration (nvEncConfig.json)
 
