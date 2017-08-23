@@ -57,7 +57,7 @@ This configuration is only valid for server implementations, as it does not requ
     "provider":"<url to an endpoint that serves json containing a username/password>"
 }
 ```
-Which enables temporary turn credential retrieval (and has a dependency on authentication, and therefore the authentication config values). The expectation is that such a provider endpoint should be secured.
+This configuration enables temporary turn credential retrieval (and has a dependency on authentication, and therefore the authentication config values). The expectation is that such a provider endpoint should be secured.
 
 # NVEncode Configuration (nvEncConfig.json)
 
