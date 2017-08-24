@@ -21,9 +21,9 @@
 
 ### iceConfiguration
 
-> Supported values: `relay`, `stun`, `none`
+> Supported values: `relay`, `stun`, `none`, `not defined`
 
-Indicates the [ICE](https://en.wikipedia.org/wiki/Interactive_Connectivity_Establishment) configuration. `relay` indicates that we should use [TURN](https://tools.ietf.org/html/rfc5766), `stun` indicates we should use [STUN](https://en.wikipedia.org/wiki/STUN). `none` indicates we should use [STUN](https://en.wikipedia.org/wiki/STUN) with Google's public stun servers.
+Indicates the [ICE](https://en.wikipedia.org/wiki/Interactive_Connectivity_Establishment) configuration. `relay` indicates that we should use [TURN](https://tools.ietf.org/html/rfc5766), `stun` indicates we should use [STUN](https://en.wikipedia.org/wiki/STUN). `none` and `not defined` indicate we should use [STUN](https://en.wikipedia.org/wiki/STUN) with Google's public stun servers.
 
 ### turnServer
 
