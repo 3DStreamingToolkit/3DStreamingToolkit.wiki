@@ -10,7 +10,7 @@
         "password": "<password>"
       },
       "stunServer": {
-        "uri": "stun:<url>:3478"
+        "uri": "<url>:<port>"
       },
       "server": "<url>",
       "port": 80
