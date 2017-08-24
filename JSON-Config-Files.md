@@ -14,6 +14,50 @@
       "heartbeat": 5000
     }
 
+## Detailed values
+
+### iceConfiguration
+
+> Supported values: `relay`, `none`
+
+Indicates the [ICE](https://en.wikipedia.org/wiki/Interactive_Connectivity_Establishment) configuration. `relay` indicates that we should use [TURN](https://tools.ietf.org/html/rfc5766), `none` indicates we should use stun (and google's public stun servers).
+
+### turnServer
+
+> Supported values: `json object`, `not defined`
+
+Only valid when `iceConfiguration` is `relay`. Defines the [TURN](https://tools.ietf.org/html/rfc5766) configuration values for connection establishment. 
+
+#### username
+
+> Supported values: `string`
+
+Provides a username to use when authenticating to the [TURN](https://tools.ietf.org/html/rfc5766) server.
+
+#### password
+
+> Supported values: `string`
+
+Provides a password to use when authenticating to the [TURN](https://tools.ietf.org/html/rfc5766) server.
+
+### server
+
+> Supported values: `string, uri`
+
+Indicates the signalling server (see our implementation [here](github.com/anastasiia-zolochevska/signaling-server)) uri that we will connect to, and use for signalling.
+
+### port
+
+> Supported values: `int, port`
+
+Indicates the signalling server (see our implementation [here](github.com/anastasiia-zolochevska/signaling-server)) port that we will connect to, and use for signalling.
+
+### heartbeat
+
+> Supported values: `int, time in ms`
+
+A value of `0` disables this. Indicates the interval at which a `HTTP GET /heartbeat` request will be sent to the signalling server throughout the duration of the session. This helps the signalling server determine when connections have gone stale, or failed.
+
 ## WebRTCConfig Extensions
 
 These additional snippets of configuration enable features, and can be appended to the above configuration to configure and leverage these features.
