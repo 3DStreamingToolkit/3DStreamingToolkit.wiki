@@ -59,13 +59,13 @@ The uri that we will communicate with to request [STUN](https://en.wikipedia.org
 
 > Supported values: `string, uri`
 
-Indicates the signalling server (see our implementation [here](github.com/anastasiia-zolochevska/signaling-server)) uri that we will connect to, and use for signalling.
+Indicates the signalling server (see our implementation [here](https://github.com/anastasiia-zolochevska/signaling-server)) uri that we will connect to, and use for signalling.
 
 ### port
 
 > Supported values: `int, port`
 
-Indicates the signalling server (see our implementation [here](github.com/anastasiia-zolochevska/signaling-server)) port that we will connect to, and use for signalling.
+Indicates the signalling server (see our implementation [here](https://github.com/anastasiia-zolochevska/signaling-server)) port that we will connect to, and use for signalling.
 
 ### heartbeat
 
