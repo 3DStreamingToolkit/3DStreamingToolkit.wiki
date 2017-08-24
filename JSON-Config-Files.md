@@ -9,6 +9,9 @@
         "username": "<username>",
         "password": "<password>"
       },
+      "stunServer": {
+        "uri": "stun:<url>:3478"
+      },
       "server": "<url>",
       "port": 80
       "heartbeat": 5000
@@ -18,9 +21,9 @@
 
 ### iceConfiguration
 
-> Supported values: `relay`, `stun`
+> Supported values: `relay`, `stun`, `none`
 
-Indicates the [ICE](https://en.wikipedia.org/wiki/Interactive_Connectivity_Establishment) configuration. `relay` indicates that we should use [TURN](https://tools.ietf.org/html/rfc5766), `stun` indicates we should use [STUN](https://en.wikipedia.org/wiki/STUN) (and google's public stun servers).
+Indicates the [ICE](https://en.wikipedia.org/wiki/Interactive_Connectivity_Establishment) configuration. `relay` indicates that we should use [TURN](https://tools.ietf.org/html/rfc5766), `stun` indicates we should use [STUN](https://en.wikipedia.org/wiki/STUN). `none` indicates we should use [STUN](https://en.wikipedia.org/wiki/STUN) with Google's public stun servers.
 
 ### turnServer
 
@@ -39,6 +42,18 @@ Provides a username to use when authenticating to the [TURN](https://tools.ietf.
 > Supported values: `string`
 
 Provides a password to use when authenticating to the [TURN](https://tools.ietf.org/html/rfc5766) server.
+
+### stunServer
+
+> Supported values: `json object`, `not defined`
+
+Only valid when `iceConfiguration` is `stun`. Defines the [STUN](https://en.wikipedia.org/wiki/STUN) configuration values for connection establishment.
+
+#### uri
+
+> Supported values: `string, uri`
+
+The uri that we will communicate with to request [STUN](https://en.wikipedia.org/wiki/STUN) information for connection establishment.
 
 ### server
 
