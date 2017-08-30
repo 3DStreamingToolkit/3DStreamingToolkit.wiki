@@ -37,7 +37,7 @@ Discover what features are landed across the different components and targets of
     <td>✔️</td>
     <td>✔️</td>
     <td>✔️</td>
-    <td>❌</td>
+    <td>✔️</td>
   </tr>
   <tr>
     <td>Chrome</td>
