@@ -79,8 +79,6 @@ These additional snippets of configuration enable features, and can be appended 
 
 ### Client authentication
 
-> Note: Not yet landed on master. See [the pr](https://github.com/CatalystCode/3dtoolkit/pull/63).
-
 > Note: this config is only valid in client implementations.
 
 ```
@@ -90,11 +88,9 @@ These additional snippets of configuration enable features, and can be appended 
 }
 ```
 
-This configuration is only valid for client implementations, as it requires interactive login on behalf of a user. We'll cover what a oauth24d provider implementation should look like in the wiki, but in the meantime it is effectively an authentication service like https://developers.google.com/identity/protocols/OAuth2ForDevices
+This configuration is only valid for client implementations, as it requires interactive login on behalf of a user. An OAuth24D provider is any service that implements the [oauth24d](https://github.com/bengreenier/oauth24d) RESTful api, much like https://developers.google.com/identity/protocols/OAuth2ForDevices.
 
 ### Server authentication
-
-> Note: Not yet landed on master. See [the pr](https://github.com/CatalystCode/3dtoolkit/pull/63).
 
 > Note: this config is only valid in server implementations.
 
@@ -107,7 +103,7 @@ This configuration is only valid for client implementations, as it requires inte
 }
 ```
 
-This configuration is only valid for server implementations, as it does not require interactive login, and is authenticated on behalf of an application, not a user. We'll cover how to create and configure this type of authentication identity in the wiki, but in the meantime it is effectively an aadv1 application, like https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-protocols-oauth-service-to-service
+This configuration is only valid for server implementations, as it does not require interactive login, and is authenticated on behalf of an application, not a user. Our server authentication mechanism is effectively an aadv1 application, like https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-protocols-oauth-service-to-service
 
 ### Temporary turn credentials
 
