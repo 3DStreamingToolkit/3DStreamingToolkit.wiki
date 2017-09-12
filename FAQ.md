@@ -5,9 +5,13 @@ The page contains some commonly asked questions, failures, and quick solutions.
 ## Build Issues
 
 ### "uuid" attribute not found
+Based on [this issue](https://github.com/CatalystCode/3dtoolkit/issues/75).
+
 Make sure to set your build to `x86` and `Release`. This is specific to the MediaEngineUWP native component.
 
 ### Unity client build failure
+Based on [this issue](https://github.com/CatalystCode/3dtoolkit/issues/64).
+
 **Problem:** The unity client fails to build, giving the following error:
 
 ```
@@ -32,6 +36,8 @@ You will need to rebuild the `Plugins\UnityClient\WebRTCWraper` project in `x86/
 You may need to close and reopen unity afterward.
 
 ### Can't build StreamingDirectXHololensClient
+Based on [this issue](https://github.com/CatalystCode/3dtoolkit/issues/69).
+
 **Problem**: You're getting the following error:
 ```
 3>C:\Program Files (x86)\MSBuild\Microsoft\.NetNative\x86\ilc\IlcInternals.targets(318,5): error : Error: Windows Runtime metadata is invalid in Windows SDK, follow the steps in http://go.microsoft.com/fwlink/?LinkId=733341 to repair your installation.
@@ -52,10 +58,14 @@ If you've reached this issue and you **don't have the SDK at all** you can get i
 ## App Issues
 
 ### StreamingDirectxClient.exe showing white screen on server connect
-This can be addressed by changing `useSoftwareEncoding` in **nvEncConfig.json** to `true`. Wider issue documented [here](https://github.com/CatalystCode/3dtoolkit/issues/78).  
+Based on [this issue](https://github.com/CatalystCode/3dtoolkit/issues/78).
+
+This can be addressed by changing `useSoftwareEncoding` in **nvEncConfig.json** to `true`.
 
 ### Why do server samples running on MacOS crash when trying to connect
-See https://github.com/CatalystCode/3dtoolkit/issues/80 - the macbook audio driver is not supported by the version of webrtc our toolkit currently targets. The easiest workaround is to disable the audio devices.
+Based on [this issue](https://github.com/CatalystCode/3dtoolkit/issues/80).
+
+The macbook audio driver is not supported by the version of webrtc our toolkit currently targets. The easiest workaround is to disable the audio devices.
 
 ### Unity server sample fails to connect
 Based on [this issue](https://github.com/CatalystCode/3dtoolkit/issues/82).
