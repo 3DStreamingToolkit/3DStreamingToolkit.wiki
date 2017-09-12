@@ -1,4 +1,4 @@
-> Note: if you don't see the answer here, please search [our issues](https://github.com/CatalystCode/3dtoolkit/issues) for your question, before [opening a new one](https://github.com/CatalystCode/3dtoolkit/issues/new).
+> Note: if you don't see the answer here, **please search [our issues](https://github.com/CatalystCode/3dtoolkit/issues) for your question**, before [opening a new one](https://github.com/CatalystCode/3dtoolkit/issues/new).
 
 The page contains some commonly asked questions, failures, and quick solutions.
 
