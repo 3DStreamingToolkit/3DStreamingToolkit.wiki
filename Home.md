@@ -1,4 +1,6 @@
 # Welcome to the 3dtoolkit wiki!
+## Troubleshooting
+Please check out our [[FAQ]] guide for help with troubleshooting. 
 
 ## Background
 
