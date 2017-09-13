@@ -28,3 +28,9 @@ If environment variable APPINSIGHTS_INSTRUMENTATIONKEY is set, logs are availabl
 ## Authentication
 
 Authentication with Azure Active Directory B2C is coming soon.
+
+## Standing up production TURN/STUN/Signaling Servers
+
++ Signaling Server (Node.JS) - https://github.com/anastasiia-zolochevska/signaling-server
++ TURN Server (optional, needed for VPN/Proxy networks) - https://github.com/anastasiia-zolochevska/coturn-to-azure-deployment
+
