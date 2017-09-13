@@ -14,12 +14,16 @@ Please check out our [[FAQ]] guide for help with troubleshooting.
 
 [[What is 3DToolkit]]
 
+[[Feature Matrices]]
+
 ## SDK
 [[Prerequisites]]
 
 [[SDK Install - Build]]
 
 ## Developer Resources 
+[[Configuring Authentication]]
+
 [[Building WebRTC from source]]
 
 [[JSON Config Files]]
