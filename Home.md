@@ -1,4 +1,12 @@
 # Welcome to the 3dtoolkit wiki!
+
+- [Troubleshooting](https://github.com/CatalystCode/3dtoolkit/wiki#troubleshooting)
+- [Background](https://github.com/CatalystCode/3dtoolkit/wiki#background)
+- [SDK](https://github.com/CatalystCode/3dtoolkit/wiki#sdk)
+- [Developer Resources](https://github.com/CatalystCode/3dtoolkit/wiki#developer-resources)
+- [Services Setup](https://github.com/CatalystCode/3dtoolkit/wiki#services-setup)
+- [Samples](https://github.com/CatalystCode/3dtoolkit/wiki#samples)
+
 ## Troubleshooting
 Please check out our [[FAQ]] guide for help with troubleshooting. 
 
@@ -11,13 +19,15 @@ Please check out our [[FAQ]] guide for help with troubleshooting.
 
 [[SDK Install - Build]]
 
+## Developer Resources 
+[[Building WebRTC from source]]
+
+[[JSON Config Files]]
 
 ## Services Setup
 [[Signaling Service]]
 
 [[TURN Service]]
-
-[[JSON Config Files]]
 
 ## Samples
 
