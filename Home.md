@@ -28,6 +28,8 @@ Please check out our [[FAQ]] guide for help with troubleshooting.
 
 [[JSON Config Files]]
 
+[[Grabbing and Distributing Binaries]]
+
 ## Services Setup
 [[Signaling Service]]
 
