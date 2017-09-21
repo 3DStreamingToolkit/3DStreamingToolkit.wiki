@@ -8,7 +8,7 @@
 
 ## Installing Prebuilt Libraries
 
-After cloning this repository, run  .\setup.cmd  before opening the Project/Solution structure.
+After cloning this repository, run  `.\setup.cmd`  before opening the Project/Solution structure.
 
 This will install and configure the following:
 
@@ -21,7 +21,7 @@ This will install and configure the following:
 * [WebRTC-UWP M54](https://github.com/webrtc-uwp/webrtc-uwp-sdk) synced release for UWP-based clients (Hololens)
 
 
->Note: We can't currently use the [directxtk nuget](https://www.nuget.org/packages?q=directxtk) because they don't provide static linking targets for release builds.
+> Note: We can't currently use the [directxtk nuget](https://www.nuget.org/packages?q=directxtk) because they don't provide static linking targets for release builds.
 
 
 Once you see  Libraries retrieved and up to date  you may proceed and open the 3DStreamingToolkit.sln solution.
@@ -31,11 +31,9 @@ Once you see  Libraries retrieved and up to date  you may proceed and open the 3
 
 Build the solution from Visual Studio, and look in:
 
-* \3dtoolkit-directx\Samples\**\Build\**  for server binaries.
+* `Build` for client and server binaries, separated by folder.
 
-* \WebRTCNativeClient\Build\**  for the native client binaries.
-
-* \WebRTCLibs\**\Exe\**  for the sample signaling, turn and stun server binaries.
+* `Libraries\WebRTC\Win32\Release\exe` for the sample signaling, turn and stun server binaries.
 
 
 ## Building HoloLens Unity client
@@ -43,7 +41,7 @@ Build the solution from Visual Studio, and look in:
 
 >Note: Make sure you have Unity version 5.6.1f1 with UWP tools support.
 
-You can find the HoloLens Unity client sample in  \Samples\Client\Unity . The HoloLens client is using a native dll library for video decoding that needs to be built before you open the sample in Unity. Follow these steps:
+You can find the HoloLens Unity client sample in  `Samples\Client\Unity`. The HoloLens client is using a native dll library for video decoding that needs to be built before you open the sample in Unity. Follow these steps:
 
 * Open  3DStreamingToolKit.sln  from the root folder
 
@@ -53,7 +51,7 @@ You can find the HoloLens Unity client sample in  \Samples\Client\Unity . The Ho
 
 * Build TexturesUWP and WebRtcWrapper. This will copy the necessary dll's to the Unity project folder.
 
-* Open Unity and open the HoloLens client folder  \Samples\Client\Unity  and open StereoSideBySideTexture scene.
+* Open Unity and open the HoloLens client folder  `Samples\Client\Unity`  and open StereoSideBySideTexture scene.
 
 * Open ControlScript.cs under the Scripts folder. (For now) You need to manually set the texture resolution depending on what server you are using.
 
