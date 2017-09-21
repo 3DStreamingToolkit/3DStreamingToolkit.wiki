@@ -6,7 +6,7 @@
 
 [Release/Stable Tagged Builds](https://3dtoolkitstorage.blob.core.windows.net/releases/index.html)
 
-## Installing Prebuilt Libraries for /3dtoolkit-directx
+## Installing Prebuilt Libraries
 
 After cloning this repository, run  .\setup.cmd  before opening the Project/Solution structure.
 
