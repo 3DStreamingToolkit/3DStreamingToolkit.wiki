@@ -35,6 +35,12 @@ Indicates the [ICE](https://en.wikipedia.org/wiki/Interactive_Connectivity_Estab
 
 Only valid when `iceConfiguration` is `relay`. Defines the [TURN](https://tools.ietf.org/html/rfc5766) configuration values for connection establishment. 
 
+#### uri
+
+> Supported values: `string, uri`
+
+The uri that we will communicate with using [TURN](https://tools.ietf.org/html/rfc5766) to exchange data.
+
 #### username
 
 > Supported values: `string`
