@@ -2,7 +2,7 @@ The Unity-FractalStream sample is a server sample built in Unity that supports m
 
 ## How it works
 
-Unity-FractalStream consumes a native plugin that is produced by the 3dtoolkit build pipeline. As such it's critical to first build 3dtoolkit before attempting to use the sample (see (Building)[#Building] below). 
+Unity-FractalStream consumes a native plugin that is produced by the 3dtoolkit build pipeline. As such it's critical to first build 3dtoolkit before attempting to use the sample (see [Building](#Building) below). 
 
 ### Native Plugin
 
