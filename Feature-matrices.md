@@ -66,6 +66,24 @@ Discover what features are landed across the different components and targets of
     <td>✔️</td>
     <td>❌ (unneeded, supports direct oauth2)</td>
   </tr>
+  <tr>
+    <td>Android Native</td>
+    <td>✔️</td>
+    <td>✔️</td>
+    <td>✔️</td>
+    <td>✔️</td>
+    <td>✔️</td>
+    <td>❌</td>
+  </tr>
+  <tr>
+    <td>iOS Native</td>
+    <td>✔️</td>
+    <td>✔️</td>
+    <td>✔️</td>
+    <td>✔️</td>
+    <td>✔️</td>
+    <td>❌</td>
+  </tr>
 </table>
 
 ### Server feature matrix
