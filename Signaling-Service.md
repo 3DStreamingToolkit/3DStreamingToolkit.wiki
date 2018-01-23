@@ -7,6 +7,8 @@ As of now, we recommend [this lightweight signaling server](https://github.com/a
 If you're using our client and server applications, on launch you will get a screen asking for a server and a port. Change the default values to point to the signaling server you set up above. 
 > Note: If running locally this will be `http://localhost` and `3000` by default. 
 
+For a more permanent solution, you can edit the [JSON Config File](https://github.com/CatalystCode/3dtoolkit/wiki/JSON-Config-Files#server) with your `"server": "<url>",` and `"port": 3000` 
+
 # What About the TURN/STUN Server You Mentioned?
 Right now the example applications provided are configured to expect a user-provided TURN server. However, if you edit the [JSON config files](https://github.com/CatalystCode/3dtoolkit/wiki/JSON-Config-Files) such that `"iceConfiguration": "none",` it'll default to using Google's public STUN servers. 
 
