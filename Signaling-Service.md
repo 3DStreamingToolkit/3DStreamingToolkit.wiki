@@ -1,33 +1,14 @@
 # Signaling server
+Every client and server application using this toolkit will need to connect to a signaling server and a TURN/STUN server. For an in-depth guide on what this means, please see Http/https [signaling server](https://www.html5rocks.com/en/tutorials/webrtc/infrastructure/) for [WebRTC](https://webrtc.org/) communication. 
 
-Http/https [signaling server](https://www.html5rocks.com/en/tutorials/webrtc/infrastructure/) for [WebRTC](https://webrtc.org/) communication
+As of now, we recommend [this lightweight signaling server](https://github.com/anastasiia-zolochevska/signaling-server) if you plan to spin up your own. This can run locally or in the cloud with http or https. 
 
-## Run locally
+# Configuring Your Apps To Use the Signaling Server
+If you're using our client and server applications, on launch you will get a screen asking for a server and a port. Change the default values to point to the signaling server you set up above. 
+> Note: If running locally this will be `http://localhost` and `3000` by default. 
 
-Simply run
-
-    npm install
-    node .\server.js
-
-By default server will run on port 3000. Set environment variable PORT to change it.
-
-## Deploy to Azure
-
-[Deploy To Azure](https://deploy.azure.com/?repository=https://github.com/bengreenier/signaling-server/tree/master#/form/setup)
-
-Azure Web Apps provides a highly scalable, self-patching web hosting service. This [quickstart](https://docs.microsoft.com/en-us/azure/app-service-web/app-service-web-get-started-nodejs) shows how to deploy a Node.js app to Azure Web Apps.
-
-Set environment variable (application setting) WEBSITE_NODE_DEFAULT_VERSION to "8.0.0".
-
-Specify the origins that should be allowed to make cross-origin calls in CORS section (needed for web clients). Set it to "*" to allow requests from all origins.
-
-## Logging
-
-If environment variable APPINSIGHTS_INSTRUMENTATIONKEY is set, logs are available in [Application insights](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-nodejs).
-
-## Authentication
-
-Authentication with Azure Active Directory B2C is coming soon.
+# What About the TURN/STUN Server You Mentioned?
+Right now the example applications provided are configured to expect a user-provided TURN server. However, if you edit the [JSON config files](https://github.com/CatalystCode/3dtoolkit/wiki/JSON-Config-Files) such that `"iceConfiguration": "none",` it'll default to using Google's public STUN servers. 
 
 ## Standing up production TURN/STUN/Signaling Servers
 
