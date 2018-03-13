@@ -124,6 +124,29 @@ This configuration is only valid for server implementations, as it does not requ
 ```
 This configuration enables temporary turn credential retrieval (and has a dependency on authentication, and therefore the authentication config values). The expectation is that such a provider endpoint should be secured.
 
+# Server Configuration (serverConfig.json)
+
+3DToolkit's sample server applications have server specific configuration that is stored in an external JSON configuration file (serverConfig.json). It can be used to configure encoding dimensions, system service status, system capacity, and system service installation settings.
+
+For more information on system capacity, see [this page](https://github.com/CatalystCode/3dtoolkit/wiki/Multi-peer).
+
+```
+{
+  "serverConfig": {
+    "width": 1280,
+    "height": 720,
+    "systemService": false,
+    "systemCapacity": -1
+  },
+  "serviceConfig": {
+    "name": "3DStreamingRenderingService",
+    "displayName": "3D Streaming Rendering Service",
+    "serviceAccount": "NT AUTHORITY\\NetworkService",
+    "servicePassword":  null
+  }
+}
+```
+
 # NVEncode Configuration (nvEncConfig.json)
 
 3DToolkit's sample server applications make use of an external JSON configuration file (nvEncConfig.json) to manage the settings used for video encoding.  Below is an example nvEncConfig.json file. This file should be placed in your executable directory.
