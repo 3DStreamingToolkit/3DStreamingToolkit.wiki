@@ -128,15 +128,15 @@ This configuration enables temporary turn credential retrieval (and has a depend
 
 3DToolkit's sample server applications have server specific configuration that is stored in an external JSON configuration file (serverConfig.json). It can be used to configure encoding dimensions, system service status, system capacity, and system service installation settings.
 
-For more information on system capacity, see [this page](https://github.com/CatalystCode/3dtoolkit/wiki/Multi-peer).
-
 ```
 {
   "serverConfig": {
     "width": 1280,
     "height": 720,
     "systemService": false,
-    "systemCapacity": -1
+    "systemCapacity": -1,
+    "autoCall": false,
+    "autoConnect": false
   },
   "serviceConfig": {
     "name": "3DStreamingRenderingService",
@@ -146,6 +146,18 @@ For more information on system capacity, see [this page](https://github.com/Cata
   }
 }
 ```
+
+### systemCapacity
+
+Controls [multi-peer](https://github.com/CatalystCode/3dtoolkit/wiki/Multi-peer) capacity.
+
+### autoCall
+
+When set to `true`, the server will auto call the first peer, connecting the session.
+
+### autoConnect
+
+When set to `true`, the server will auto connect to the signaling server.
 
 # NVEncode Configuration (nvEncConfig.json)
 
