@@ -18,7 +18,7 @@ Once finished installing, install the [Windows DDK version 1607](https://go.micr
 
 Finally, launch PowerShell with Administrative persmissions and run 
 ```
-.\WebRTCLibs\webrtcSetup.ps1 -WebRTCFolder C:\path\here
+.\Libraries\WebRTC\webrtcSetup.ps1 -WebRTCFolder C:\path\here
 ```
 (If path is omitted, it will install to `C:\WebRTCSource`. **Be careful with long path names**, depot tools may fail to install.)
 
