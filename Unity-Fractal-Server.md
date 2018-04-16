@@ -50,7 +50,7 @@ There are a handful of Unity scripts that enable our sample experience. We'll br
 
 > Note: Unity-FractalStream requires Unity 5.6.3f1 or higher (we test at 5.6.3f1)
 
-> Note: Unity-FractalStream requires that the 3dtoolkit solution is built first, to create the needed native plugins
+> Note: Unity-FractalStream requires that [the 3dtoolkit solution is built](https://github.com/CatalystCode/3dtoolkit#how-to-build) first, to create the needed native plugins
 
 + Open [the project directory](https://github.com/CatalystCode/3dtoolkit/tree/master/Samples/Server/Unity-FractalStream) in Unity
 + Navigate to `File -> Build Settings`
