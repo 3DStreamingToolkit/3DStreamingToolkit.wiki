@@ -153,7 +153,7 @@ Controls [multi-peer](https://github.com/CatalystCode/3dtoolkit/wiki/Multi-peer)
 
 ### autoCall
 
-When set to `true`, the server will auto call the first peer, connecting the session.
+When set to `true`, the server will auto call any peer that has signed in, connecting the session.
 
 ### autoConnect
 
