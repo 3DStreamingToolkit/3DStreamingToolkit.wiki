@@ -63,7 +63,7 @@ Only valid when `iceConfiguration` is `stun`. Defines the [STUN](https://en.wiki
 
 The uri that we will communicate with to request [STUN](https://en.wikipedia.org/wiki/STUN) information for connection establishment.
 
-### server
+### serverUri
 
 > Supported values: `string, uri`
 
@@ -104,7 +104,7 @@ This configuration is only valid for client implementations, as it requires inte
 
 ```
 "authentication": {
-    "authority": "<an oauth2 authority uri, tested against aadv1>",
+    "authorityUri": "<an oauth2 authority uri, tested against aadv1>",
     "resource": "<the oauth2 resource, commonly the same as clientId>",
     "clientId": "<the oauth2 authority application id>",
     "clientSecret": "<the oauth2 authority application secret>"
