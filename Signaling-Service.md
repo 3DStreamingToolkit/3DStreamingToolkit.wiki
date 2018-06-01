@@ -1,7 +1,7 @@
 # Signaling server
 Every client and server application using this toolkit will need to connect to a signaling server and a TURN/STUN server. For an in-depth guide on what this means, please see Http/https [signaling server](https://www.html5rocks.com/en/tutorials/webrtc/infrastructure/) for [WebRTC](https://webrtc.org/) communication. 
 
-As of now, we recommend [this lightweight signaling server](https://github.com/anastasiia-zolochevska/signaling-server) if you plan to spin up your own. This can run locally or in the cloud with http or https. 
+As of now, we recommend [this lightweight signaling server](https://github.com/bengreenier/webrtc-signal-http) if you plan to spin up your own. V1.3.0 onwards has full CORS support for running locally or in the cloud with http or https. 
 
 # Configuring Your Apps To Use the Signaling Server
 If you're using our client and server applications, on launch you will get a screen asking for a server and a port. Change the default values to point to the signaling server you set up above. 
