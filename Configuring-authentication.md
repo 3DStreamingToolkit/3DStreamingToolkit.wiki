@@ -1,4 +1,4 @@
-the nature of a 3dtoolkit deployment implies a complex authentication setup. This page captures the data needed to understand what components are in play, and how to configure them. It is based off of [this issue](https://github.com/CatalystCode/3dtoolkit/issues/177). 🔐 
+the nature of a 3DStreamingToolkit deployment implies a complex authentication setup. This page captures the data needed to understand what components are in play, and how to configure them. It is based off of [this issue](https://github.com/CatalystCode/3dtoolkit/issues/177). 🔐 
 
 ![Authentication Architecture Overview](https://user-images.githubusercontent.com/1167891/39771759-48355a84-52c1-11e8-98fd-dd0198aac0ed.png)
 
