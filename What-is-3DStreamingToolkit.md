@@ -22,7 +22,7 @@ All communication between clients is managed through one or more data channels. 
 
 ![Typical WebRTC usage for VOIP](http://avevawebrtc.azurewebsites.net/images/WebRTCVOIP.png)
 
-The diagram below outlines the 3D Toolkit's extensions to typical WebRTC usage.  The set of video encoders is expanded to include NVidia NVEncode hardware encoder library for real time encoding of 3D rendered content.  A custom data channel is established to manage camera transforms and user interaction events and these are applied by plugins that encapsulate rendering by Unity or native DirectX rendering engines.
+The diagram below outlines the 3DStreamingToolkit's extensions to typical WebRTC usage.  The set of video encoders is expanded to include NVidia NVEncode hardware encoder library for real time encoding of 3D rendered content.  A custom data channel is established to manage camera transforms and user interaction events and these are applied by plugins that encapsulate rendering by Unity or native DirectX rendering engines.
 
 ![WebRTC applied to 3D Streaming](http://avevawebrtc.azurewebsites.net/images//WebRTCStreaming.png)
 
