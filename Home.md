@@ -1,18 +1,18 @@
-# Welcome to the 3dtoolkit wiki!
+# Welcome to the 3DStreamingToolkit wiki!
 
-- [Troubleshooting](https://github.com/CatalystCode/3dtoolkit/wiki#troubleshooting)
-- [Background](https://github.com/CatalystCode/3dtoolkit/wiki#background)
-- [SDK](https://github.com/CatalystCode/3dtoolkit/wiki#sdk)
-- [Developer Resources](https://github.com/CatalystCode/3dtoolkit/wiki#developer-resources)
-- [Services Setup](https://github.com/CatalystCode/3dtoolkit/wiki#services-setup)
-- [Samples](https://github.com/CatalystCode/3dtoolkit/wiki#samples)
+- [Troubleshooting](https://github.com/CatalystCode/3DStreamingToolkit/wiki#troubleshooting)
+- [Background](https://github.com/CatalystCode/3DStreamingToolkit/wiki#background)
+- [SDK](https://github.com/CatalystCode/3DStreamingToolkit/wiki#sdk)
+- [Developer Resources](https://github.com/CatalystCode/3DStreamingToolkit/wiki#developer-resources)
+- [Services Setup](https://github.com/CatalystCode/3DStreamingToolkit/wiki#services-setup)
+- [Samples](https://github.com/CatalystCode/3DStreamingToolkit/wiki#samples)
 
 ## Troubleshooting
 Please check out our [[FAQ]] guide for help with troubleshooting. 
 
 ## Background
 
-[[What is 3DToolkit]]
+[[What is 3DStreamingToolkit]]
 
 [[Feature Matrices]]
 
