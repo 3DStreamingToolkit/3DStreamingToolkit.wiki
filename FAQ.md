@@ -1,16 +1,16 @@
-> Note: if you don't see the answer here, **please search [our issues](https://github.com/CatalystCode/3dtoolkit/issues) for your question**, before [opening a new one](https://github.com/CatalystCode/3dtoolkit/issues/new).
+> Note: if you don't see the answer here, **please search [our issues](https://github.com/CatalystCode/3DStreamingToolkit/issues) for your question**, before [opening a new one](https://github.com/CatalystCode/3DStreamingToolkit/issues/new).
 
 The page contains some commonly asked questions, failures, and quick solutions.
 
 ## Build Issues
 
 ### "uuid" attribute not found
-Based on [this issue](https://github.com/CatalystCode/3dtoolkit/issues/75).
+Based on [this issue](https://github.com/CatalystCode/3DStreamingToolkit/issues/75).
 
 Make sure to set your build to `x86` and `Release`. This is specific to the MediaEngineUWP native component.
 
 ### Unity client build failure
-Based on [this issue](https://github.com/CatalystCode/3dtoolkit/issues/64).
+Based on [this issue](https://github.com/CatalystCode/3DStreamingToolkit/issues/64).
 
 **Problem:** The unity client fails to build, giving the following error:
 
@@ -36,7 +36,7 @@ You will need to rebuild the `Plugins\UnityClient\WebRTCWraper` project in `x86/
 You may need to close and reopen unity afterward.
 
 ### Can't build StreamingDirectXHololensClient
-Based on [this issue](https://github.com/CatalystCode/3dtoolkit/issues/69).
+Based on [this issue](https://github.com/CatalystCode/3DStreamingToolkit/issues/69).
 
 **Problem**: You're getting the following error:
 ```
@@ -58,16 +58,16 @@ If you've reached this issue and you **don't have the SDK at all** you can get i
 ## App Issues
 
 ### StreamingDirectxClient.exe showing white screen on server connect
-Based on [this issue](https://github.com/CatalystCode/3dtoolkit/issues/78).
+Based on [this issue](https://github.com/CatalystCode/3DStreamingToolkit/issues/78).
 
-This can be addressed by changing `useSoftwareEncoding` in **nvEncConfig.json** to `true`.
+This can be addressed by removing the nvpipe.dll from the build folder. It will force WebRTC to use software encoder. 
 
 ### Why do server samples running on MacOS crash when trying to connect
-Based on [this issue](https://github.com/CatalystCode/3dtoolkit/issues/80).
+Based on [this issue](https://github.com/CatalystCode/3DStreamingToolkit/issues/80).
 
 The macbook audio driver is not supported by the version of webrtc our toolkit currently targets. The easiest workaround is to disable the audio devices.
 
 ### Unity server sample fails to connect
-Based on [this issue](https://github.com/CatalystCode/3dtoolkit/issues/82).
+Based on [this issue](https://github.com/CatalystCode/3DStreamingToolkit/issues/82).
 
 It turns out that Unity 64-bit doesn't like `x86 dll` so it fails to load `StreamingUnityServerPlugin.dll`. The solution is rebuilding the plugin (`StreamingUnityServerPlugin.sln`) as **x64** and change the build settings in Unity editor to **x86_64**.
