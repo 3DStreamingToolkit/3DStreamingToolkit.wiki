@@ -6,7 +6,7 @@
 
 [Pull Request CI Builds](https://3dtoolkitstorage.blob.core.windows.net/pullrequests/index.html) - Not recommended
 
-[Release/Stable Tagged Builds](https://3dtoolkitstorage.blob.core.windows.net/releases/index.html)
+[Release/Stable Tagged Builds](https://github.com/CatalystCode/3DStreamingToolkit/releases)
 
 ## Distributing binaries
 
