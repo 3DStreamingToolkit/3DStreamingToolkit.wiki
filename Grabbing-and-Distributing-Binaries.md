@@ -12,6 +12,6 @@
 
 > Note: Currently for others you'll need to zip and upload yourself to match the `.\WebRTCLibs\webrtcInstallLibs.ps1` script.
 
-https://3dtoolkitstorage.blob.core.windows.net/libs/m58patch_headers.zip
-https://3dtoolkitstorage.blob.core.windows.net/libs/m58patch_Win32.zip
-https://3dtoolkitstorage.blob.core.windows.net/libs/m58patch_x64.zip
+https://3dtoolkitstorage.blob.core.windows.net/libs/m62patch_headers.zip
+https://3dtoolkitstorage.blob.core.windows.net/libs/m62patch_Win32.zip
+https://3dtoolkitstorage.blob.core.windows.net/libs/m62patch_x64.zip
