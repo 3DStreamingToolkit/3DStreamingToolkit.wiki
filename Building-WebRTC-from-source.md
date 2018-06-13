@@ -2,7 +2,7 @@
 
 > Note: Make sure you install our [prerequisites](https://github.com/CatalystCode/3DStreamingToolkit#prerequisites)  
 
-In order to build the WebRTC library with the 3D Streaming toolkit extensions, you need to clone the merged native and UWP library: https://github.com/anderm/ortclib-sdk/tree/3DStreamingToolkit-M62-release 
+In order to build the WebRTC library with the 3DStreamingToolkit extensions, you need to clone the merged native and UWP library: https://github.com/anderm/ortclib-sdk/tree/3DStreamingToolkit-M62-release 
 
 Follow the instructions in the README to build the native and UWP libraries. 
 
