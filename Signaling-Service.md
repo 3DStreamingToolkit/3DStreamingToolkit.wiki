@@ -14,7 +14,7 @@ Right now the example applications provided are configured to expect a user-prov
 
 ## Standing up production TURN/STUN/Signaling Servers
 
-+ Signaling Server (Node.JS) - https://github.com/anastasiia-zolochevska/signaling-server
++ Signaling Server (Node.JS) -  https://github.com/bengreenier/3dtoolkit-signal
 + TURN Server (optional, needed for VPN/Proxy networks) -
   - Docker image for basic auth turn server - https://hub.docker.com/r/zolochevska/turn-server/ /https://github.com/anastasiia-zolochevska/turn-server-docker-image 
   - Docker image for certificate based turn server that uses postgresql for user storage - https://hub.docker.com/r/zolochevska/3dsrelayadmin/ / https://github.com/anastasiia-zolochevska/3dsrelay 
