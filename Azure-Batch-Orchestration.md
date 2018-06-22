@@ -1,22 +1,21 @@
 # Introduction
 
-"Azure Batch is a platform service for running large-scale parallel and high-performance computing (HPC) applications efficiently in the cloud. Azure Batch schedules compute-intensive work to run on a managed collection of virtual machines, and can automatically scale compute resources to meet the needs of your jobs."
+Azure Batch allows you to run large-scale parallel and high-performance computing (HPC) apps efficiently in the cloud. You can schedule compute-intensive work to run on pools of virtual machines, run tasks on those VMs and scale as needed. You may use a variety of tools/languages to create a new Batch account and its contents, including [Azure CLI](https://docs.microsoft.com/en-us/azure/batch/quick-create-cli), [Azure Portal](https://docs.microsoft.com/en-us/azure/batch/quick-create-portal), [.NET](https://docs.microsoft.com/en-us/azure/batch/quick-run-dotnet) and [Python](https://docs.microsoft.com/en-us/azure/batch/quick-run-python). 
 
-"With Azure Batch, you can easily define Azure compute resources to execute your applications in parallel, and at scale. There's no need to manually create, configure, and manage an HPC cluster, individual virtual machines, virtual networks, or a complex job and task scheduling infrastructure. Azure Batch automates or simplifies these tasks for you."
+More info on Azure Batch: [https://docs.microsoft.com/en-us/dotnet/api/overview/azure/batch?view=azure-dotnet](https://docs.microsoft.com/en-us/dotnet/api/overview/azure/batch?view=azure-dotnet)
 
-More info on Azure Batch .NET Client Library: [https://docs.microsoft.com/en-us/dotnet/api/overview/azure/batch?view=azure-dotnet](https://docs.microsoft.com/en-us/dotnet/api/overview/azure/batch?view=azure-dotnet)
 
 # VMs in 3D Streaming Toolkit
 
-The 3D Streaming Toolkit requires at least 1 Linux virtual machine to act as a [TURN](https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT) server and a pool of Windows Server virtual machines to run the rendering engine on NVIDIA GPUs. Azure Batch allows us to spin up these VMs in their own pools, within a designated virtual network (vnet).
+The 3D Streaming Toolkit requires at least 1 Linux virtual machine to act as a [TURN](https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT) server and a pool of Windows Server virtual machines to run the rendering engine on NVIDIA GPUs. Azure Batch allows us to spin up these VMs (i.e. compute nodes) in their own pools, within a designated virtual network (vnet).
 
-Please note that "The virtual network must be in the same region and subscription as the Azure Batch account. The specified subnet should have enough free IP addresses to accommodate the number of nodes in the pool. If the subnet doesn't have enough free IP addresses, the pool will partially allocate compute nodes, and a resize error will occur. "
+Please note that "_The virtual network must be in the same region and subscription as the Azure Batch account. The specified subnet should have enough free IP addresses to accommodate the number of nodes in the pool. If the subnet doesn't have enough free IP addresses, the pool will partially allocate compute nodes, and a resize error will occur._"
 
 More info on setting NetworkConfiguration.SubnetId: [https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.batch.networkconfiguration.subnetid?view=azure-dotnet#Microsoft_Azure_Batch_NetworkConfiguration_SubnetId](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.batch.networkconfiguration.subnetid?view=azure-dotnet#Microsoft_Azure_Batch_NetworkConfiguration_SubnetId)
 
 # API Endpoint for Batch Orchestration
 
-To make it easier to spin up the necessary VMs for a 3DST server environment, a Web API endpoint has been provided. The endpoint can be used to submit an HTTP POST request with the necessary required (and some optional) parameters. A Web API project named "BatchPoolWebApp" is available in the following GitHub repository:
+To make it easier to spin up the necessary VMs for a 3DST server environment, a Web API endpoint has been provided. The endpoint can be used to submit an HTTP POST request with the required (and some optional) parameters. A Web API project named "BatchPoolWebApp" is available in the following GitHub repository:
 [https://github.com/3DStreamingToolkit/cloud-deploy](https://github.com/3DStreamingToolkit/cloud-deploy)
 
 The Web API project uses [ASP.NET Core 2.1](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.1) and it requires [Visual Studio 2017](https://visualstudio.com/vs) (v15.7 or higher) and the [.NET Core SDK](https://www.microsoft.com/net/learn/apps/web/get-started/).
@@ -36,6 +35,23 @@ Below is a sample snippet of the JSON input that can be provided:
 }
 ```
 
+# Environment Setup
+
+Before you can run the Web API project and call an endpoint, you must set up the following in your Azure environment.
+1. Create a [new Virtual Network](https://docs.microsoft.com/en-us/azure/virtual-network/quick-create-portal). 
+2. Create a [new Batch account](https://docs.microsoft.com/en-us/azure/batch/batch-account-create-portal).
+3. Deploy a [Signaling Server](https://github.com/anastasiia-zolochevska/signaling-server) which will be used to route incoming client requests to a VM compute node.
+
+# Features & Limitations
+
+There are some features and limitations to be aware of when using Azure Batch:
+* When using [CloudServiceConfiguration](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.batch.cloudserviceconfiguration?view=azure-dotnet), _only_ Windows VMs can be generated.
+* When using [VirtualMachineConfiguration](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.batch.virtualmachineconfiguration?view=azure-dotnet), _both_ Windows and Linux VMs can be generated.
+* The Batch Service use [VM Scale Sets](https://docs.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-overview) to provide Linux compute nodes. 
+* When using a VM Configuration, an image can be used from the [Azure Marketplace](https://azure.microsoft.com/marketplace/virtual-machines/) or from a custom image.
+* If using a [custom image](https://docs.microsoft.com/en-us/azure/batch/batch-custom-images), the VM image must reside in the same region and subscription as the Azure Batch account.
+* Windows VM sizes must be selected from [sizes available for Windows on Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/sizes?toc=%2fazure%2fvirtual-machines%2fwindows%2ftoc.json). 
+* Linux VM sizes must be selected from one of the [sizes available for Linux on Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/sizes?toc=%2fazure%2fvirtual-machines%2flinux%2ftoc.json). 
 
 # Resources & Links:
 * Azure Batch website: https://azure.microsoft.com/en-us/services/batch/
