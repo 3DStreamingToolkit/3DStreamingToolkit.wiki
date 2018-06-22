@@ -37,3 +37,10 @@ Below is a sample snippet of the JSON input that can be provided:
 ```
 
 
+# Resources & Links:
+* Azure Batch website: https://azure.microsoft.com/en-us/services/batch/
+* Batch Documentation: https://docs.microsoft.com/en-us/azure/batch/
+* Batch Samples on GitHub: https://github.com/Azure/azure-batch-samples
+* Azure Code Samples: https://azure.microsoft.com/en-us/resources/samples/?service=batch&sort=0
+* Batch Pool Projects: https://github.com/shahedc/BatchPoolProjects
+
