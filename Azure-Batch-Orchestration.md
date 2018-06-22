@@ -42,6 +42,31 @@ Before you can run the Web API project and call an endpoint, you must set up the
 2. Create a [new Batch account](https://docs.microsoft.com/en-us/azure/batch/batch-account-create-portal).
 3. Deploy a [Signaling Server](https://github.com/anastasiia-zolochevska/signaling-server) which will be used to route incoming client requests to a VM compute node.
 
+# App Settings for ASP .NET Configuration
+
+ASP .NET Core allows you to store your [application settings](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-2.1&tabs=basicconfiguration) in an "appsettings.json" file, and environment-specific files such as "appsettings.Development.json". [Environments](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-2.1&tabs=basicconfiguration) may include: Development, Staging and Production.
+
+Below is a sample of an "appsettings.Development.json" file in the Web API project:
+
+```json
+{
+  "BatchAccountName": "REPLACE_BATCH_ACCOUNT_NAME",
+  "BatchAccountKey": "REPLACE_BATCH_ACCOUNT_KEY",
+  "BatchAccountUrl": "REPLACE_BATCH_ACCOUNT_URL",
+  "Logging": {
+    "LogLevel": {
+      "Default": "Debug",
+      "System": "Information",
+      "Microsoft": "Information"
+    }
+  }
+}
+
+```
+
+The placeholder values beginning with REPLACE_ should be replaced by your actual Batch Account credentials.
+
+
 # Features & Limitations
 
 There are some features and limitations to be aware of when using Azure Batch:
