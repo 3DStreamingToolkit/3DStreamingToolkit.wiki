@@ -66,6 +66,13 @@ Below is a sample of an "appsettings.Development.json" file in the Web API proje
 
 The placeholder values beginning with REPLACE_ should be replaced by your actual Batch Account credentials.
 
+# HTTPS and SSL in ASP .NET Web API
+
+By default, ASP .NET Core provides an SSL certificate that can be used during development. This allows the developer to [enforce https](https://docs.microsoft.com/en-us/aspnet/core/security/enforcing-ssl?view=aspnetcore-2.1&tabs=visual-studio) when calling any URI or endpoint in the application. 
+
+When testing with a utility such as Postman, you may have to disable SSL certificate verification, in case the dev certificate is being blocked. Below is a screenshot of the Postman settings screen, showing this option.
+
+![postman-ssl](https://user-images.githubusercontent.com/779562/41788944-792426d4-761b-11e8-9e03-c8ad9b34173c.PNG)
 
 # Features & Limitations
 
