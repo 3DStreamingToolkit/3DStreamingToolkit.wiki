@@ -19,9 +19,7 @@ More info on setting NetworkConfiguration.SubnetId: [https://docs.microsoft.com/
 To make it easier to spin up the necessary VMs for a 3DST server environment, a Web API endpoint has been provided. The endpoint can be used to submit an HTTP POST request with the necessary required (and some optional) parameters. A Web API project named "BatchPoolWebApp" is available in the following GitHub repository:
 [https://github.com/3DStreamingToolkit/cloud-deploy](https://github.com/3DStreamingToolkit/cloud-deploy)
 
-The Web API project uses ASP.NET Core 2.1 and it requires [https://visualstudio.com/vs](Visual Studio 2017) (v15.7 or higher) and the [https://www.microsoft.com/net/learn/apps/web/get-started/
-](.NET Core SDK).
-
+The Web API project uses [ASP.NET Core 2.1](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.1) and it requires [Visual Studio 2017](https://visualstudio.com/vs) (v15.7 or higher) and the [.NET Core SDK](https://www.microsoft.com/net/learn/apps/web/get-started/).
 
 Below is a sample snippet of the JSON input that can be provided:
 
