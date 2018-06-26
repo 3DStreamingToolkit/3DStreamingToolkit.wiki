@@ -1,4 +1,3 @@
-# Azure Batch Tutorial
 
 This tutorial provides instructions on how to set up Azure Batch for use with the 3D Streaming Toolkit.
 1. Log in to Azure.
