@@ -7,7 +7,7 @@ This tutorial provides instructions on how to set up Azure Batch for use with th
 5. Clone/Download the Batch Pool web app/api project.
 6. Run the Web API project, locally or in the cloud.
 7. Invoke the Web API endpoint BatchApi with HTTP POST.
-8 Browse the Batch account using the Portal or Batch Explorer.
+8.  Browse the Batch account using the Portal or Batch Explorer.
 
 # 1. Log in to Azure.
 
