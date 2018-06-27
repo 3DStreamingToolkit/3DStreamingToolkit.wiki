@@ -17,7 +17,7 @@ The target machine must run Windows 10 or Windows Server 2016 and must have a co
 * (optional) For VPN/Corp networks, you will need a TURN server. For setup, follow the instructions [here](https://www.microsoft.com/developerblog/2018/01/29/orchestrating-turn-servers-cloud-deployment). The Docker container with simple TURN server is enough for the end-to-end tests. 
 
 ### 3. Modify the `webrtcConfig.json`
-In order to test the client connection, you need to modify `webrtcConfig.json` and specify the signaling and TURN server created above. In case you do not want to test a VPN/Corp network connection, set the `iceConfiguration` to `none`. The final configuration should look like:
+In order to test the end-to-end scenario, you need to modify `webrtcConfig.json` and specify the signaling and TURN server created above. In case you do not want to test a VPN/Corp network connection, set the `iceConfiguration` to `none`. The final configuration should look like:
 ```
 {
   "iceConfiguration": "none",
