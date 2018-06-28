@@ -11,7 +11,10 @@ This tutorial provides instructions on how to set up Azure Batch for use with th
 
 # 1. Log in to Azure.
 
-placeholder text. 
+Log in to the Azure Portal at: https://portal.azure.com
+
+![01-login-portal](https://user-images.githubusercontent.com/779562/42053151-c261c35c-7ade-11e8-953a-6560c88a54c2.png)
+
  
 # 2. Create a new Virtual Network.
 
