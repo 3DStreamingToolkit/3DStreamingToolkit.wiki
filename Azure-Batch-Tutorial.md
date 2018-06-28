@@ -10,6 +10,7 @@ This tutorial provides instructions on how to set up Azure Batch for use with th
 8.  Browse the Batch account using the Portal or Batch Explorer.
 9. Customizing your Compute Nodes.
 10. Setting up Azure AD for Batch usage.
+BONUS: Virtual Networks for Batch usage.
 
 # 1. Log in to Azure.
 
@@ -188,6 +189,74 @@ After you've registered your Batch application, you may browse the Azure Portal 
 
 ![10-azure-ad-batch](https://user-images.githubusercontent.com/779562/42062008-2307277c-7afa-11e8-8724-af02caae88a3.png)
  
+# BONUS: Network Configuration
+
+In the very first step, we set up a Virtual Network. In order to use it programmatically with the Batch SDK, simply set the [NetworkConfiguration.SubnetId](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.batch.networkconfiguration.subnetid?view=azure-dotnet#Microsoft_Azure_Batch_NetworkConfiguration_SubnetId) property to the Subnet Id value of your Virtual Network. You can also customize the Port/IP restrictions for your virtual network. 
+
+Sample Code to set NetworkConfiguration for a Batch pool
+```C#
+pool.NetworkConfiguration = GetNetworkConfiguration();
+```
+
+Sample Code to set up a Network Configuration 
+```C#
+private static NetworkConfiguration GetNetworkConfiguration()
+{
+    return new NetworkConfiguration
+    {
+        SubnetId = subNetIdValue, // REPLACE with actual subNetIdValue
+        EndpointConfiguration = new PoolEndpointConfiguration(new InboundNatPool[]
+            {
+            // No NSG - default is to allow all access
+            new InboundNatPool(
+                name: "ControlPlane", 
+                protocol: InboundEndpointProtocol.Tcp,
+                backendPort: 56001,
+                frontendPortRangeStart: 56001,
+                frontendPortRangeEnd: 56040,
+                networkSecurityGroupRules: new NetworkSecurityGroupRule[]
+                {
+                    new NetworkSecurityGroupRule(
+                        priority: 150,
+                        access: NetworkSecurityGroupRuleAccess.Allow,
+                        sourceAddressPrefix: "59.102.23.127"),
+                    new NetworkSecurityGroupRule(
+                        priority: 151,
+                        access: NetworkSecurityGroupRuleAccess.Deny,
+                        sourceAddressPrefix: "*"),
+                }),
+
+            // NSG to allow single IP.  For more details on NSGs
+            // https://docs.microsoft.com/en-us/azure/virtual-network/virtual-networks-nsg
+            new InboundNatPool(
+                name: "Host0",
+                protocol: InboundEndpointProtocol.Tcp,
+                backendPort: 8000,
+                frontendPortRangeStart: 8000,
+                frontendPortRangeEnd: 8039,
+                networkSecurityGroupRules: new NetworkSecurityGroupRule[]
+                {
+                    new NetworkSecurityGroupRule(
+                        priority: 160,
+                        access: NetworkSecurityGroupRuleAccess.Allow,
+                        sourceAddressPrefix: "Internet"),
+                }),
+            }.ToList())
+    };
+}
+```
+
+There are some guidelines and restrictions when using a creating a Virtual Network for use with Batch. Note that these may be subject to change.  
+* The specified Virtual Network (VNet) must be in the same Azure region as the Azure Batch account.
+* The specified VNet must be in the same subscription as the Azure Batch account.
+* The specified VNet must be a Classic VNet. VNets created via Azure Resource Manager are not supported.
+* The specified subnet should have enough free IP addresses to accommodate the "targetDedicated" property. If the subnet doesn't have enough free IP addresses, the pool will partially allocate compute nodes, and a resize error will occur.
+* The "MicrosoftAzureBatch" service principal must have the "Classic Virtual Machine Contributor" Role-Based Access Control (RBAC) role for the specified VNet. If the specified RBAC role is not given, the Batch service returns 400 (Bad Request).
+* The specified subnet must allow communication from the Azure Batch service to be able to schedule tasks on the compute nodes. This can be verified by checking if the specified VNet has any associated Network Security Groups (NSG). If communication to the compute nodes in the specified subnet is denied by an NSG, then the Batch service will set the state of the compute nodes to unusable.
+* This property can be specified only for pools created with cloudServiceConfiguration. If this is specified on pools created with the virtualMachineConfiguration property, the Batch service returns 400 (Bad Request).
+
+**SOURCE**: https://blogs.msdn.microsoft.com/maheshk/2016/11/25/how-to-specify-vnetclassic-when-creating-new-azurebatchpool-compute-nodes/
+
 # Related resources
 
 * Azure Batch website: https://azure.microsoft.com/en-us/services/batch/
