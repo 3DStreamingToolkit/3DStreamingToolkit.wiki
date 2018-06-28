@@ -75,7 +75,25 @@ Log in to the Azure Portal at: https://portal.azure.com
  
 # 7. Invoke the Web API endpoint BatchApi with HTTP POST.
 
-placeholder text. 
+1. Make a note of the Web API endpoint, e.g.
+2. Prepare to call the endpoint with a POST request, e.g. using a tool such as Postman
+3. Use the JSON sample below and replace the values to provide your own input.
+4. Call the endpoint and observe the response.
+
+```
+{
+  "signalingServer": "SIGNALING_URI", // Required
+  "signalingServerPort": 80, // Required
+  "renderingPoolId": "RENDERING_POOL_ID",
+  "renderingJobId": "RENDERING_JOB_ID",
+  "dedicatedRenderingNodes": 1,
+  "maxUsersPerRenderingNode": 1,
+  "turnPoolId": "TURN_POOL_ID",
+  "dedicatedTurnNodes": 1
+}
+```
+
+![07-web-api-post](https://user-images.githubusercontent.com/779562/42055254-941b6f2e-7ae4-11e8-8f19-c20687143d0f.PNG)
  
 # 8 Browse the Batch account using the Portal or Batch Explorer.
 
