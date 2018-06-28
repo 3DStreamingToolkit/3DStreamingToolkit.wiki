@@ -68,4 +68,10 @@ In case you have one more tests failing, here is a guideline of what could be wr
    * [ERROR] WAIT_FOR_SERVER - The server connection to the signaling server was not successful.
    * [ERROR] INIT_PEER_CONNECTION - The TURN configuration is invalid. Make sure you have the correct turn `uri`, `username` and `password` in the `webrtcConfig.json`, or, switch the `iceConfiguration` to `none`
    * [ERROR] STREAM_VIDEO - The video stream was not received. Check your Nvidia and GPU drivers. 
-   * [ERROR] OPEN_DATA_CHANNEL - The data channel could not open, are you blocking all UDP ports? 
+   * [ERROR] OPEN_DATA_CHANNEL - The data channel could not open, are you blocking all UDP ports?
+
+## One rendering server connects to multiple clients test
+In **DISABLED_MultiClientsToServer** test, you can set the following parameters:
+* _MaxClients_: The number of clients connecting to the rendering server at the same time. Note that if you increase this number, the performance will drop.
+* _MinFPS_: If there is any client has lower fps than this value, the test will fail.
+* _MaxLatency_: If there is any client has higher latency than this value, the test will fail.
