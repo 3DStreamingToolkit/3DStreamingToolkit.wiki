@@ -27,7 +27,11 @@ Log in to the Azure Portal at: https://portal.azure.com
  
 # 3. Deploy a Signaling Server.
 
-placeholder text. 
+1. Refer to the Signaling Server from the following repo: https://github.com/anastasiia-zolochevska/signaling-server
+2. Clone the repo locally if you wish to download the code.
+3. Click the "Deploy to Azure" button directly from the repo's Readme page.
+
+![03-signaling-server-deploy](https://user-images.githubusercontent.com/779562/42054080-676a9d9a-7ae1-11e8-9d25-9893d261bebc.PNG)
  
 # 4. Create a new Azure Batch account.
 
