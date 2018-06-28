@@ -5,7 +5,7 @@ This tutorial provides instructions on how to set up Azure Batch for use with th
 3. Deploy a Signaling Server.
 4. Create a new Azure Batch account.
 5. Clone/Download the Batch Pool web app/api project.
-6. Run the Web API project, locally or in the cloud.
+6. Run the Web project, locally or in the cloud.
 7. Invoke the Web API endpoint BatchApi with HTTP POST.
 8.  Browse the Batch account using the Portal or Batch Explorer.
 
@@ -51,9 +51,27 @@ Log in to the Azure Portal at: https://portal.azure.com
 
 ![05-batch-pool-web-app](https://user-images.githubusercontent.com/779562/42054585-d39d8b16-7ae2-11e8-8cb6-a97c34172fb2.PNG)
  
-# 6. Run the Web API project, locally or in the cloud.
+# 6. Run the Web project, locally or in the cloud.
 
-placeholder text. 
+1. Update the JSON configuration file for your environment.
+2. During development, use the file "appsettings.Development.json"
+3. Refer to the sample settings below and replace with your own values:
+4. Run the Web App project locally or after deploying to your Azure account.
+
+```
+{
+  "BatchAccountName": "REPLACE_BATCH_ACCOUNT_NAME",
+  "BatchAccountKey": "REPLACE_BATCH_ACCOUNT_KEY",
+  "BatchAccountUrl": "REPLACE_BATCH_ACCOUNT_URL",
+  "Logging": {
+    "LogLevel": {
+      "Default": "Debug",
+      "System": "Information",
+      "Microsoft": "Information"
+    }
+  }
+}
+```
  
 # 7. Invoke the Web API endpoint BatchApi with HTTP POST.
 
