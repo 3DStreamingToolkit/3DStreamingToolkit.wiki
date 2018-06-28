@@ -75,7 +75,7 @@ Log in to the Azure Portal at: https://portal.azure.com
  
 # 7. Invoke the Web API endpoint BatchApi with HTTP POST.
 
-1. Make a note of the Web API endpoint, e.g.
+1. Make a note of the Web API endpoint and append the API controller name, e.g. https://localhost:44329/api/BatchApi
 2. Prepare to call the endpoint with a POST request, e.g. using a tool such as Postman
 3. Use the JSON sample below and replace the values to provide your own input.
 4. Call the endpoint and observe the response.
