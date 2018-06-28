@@ -9,6 +9,7 @@ This tutorial provides instructions on how to set up Azure Batch for use with th
 7. Invoke the Web API endpoint BatchApi with HTTP POST.
 8.  Browse the Batch account using the Portal or Batch Explorer.
 9. Customizing your Compute Nodes.
+10. Setting up Azure AD for Batch usage.
 
 # 1. Log in to Azure.
 
@@ -161,6 +162,31 @@ virtualMachineConfiguration: new VirtualMachineConfiguration(
 ```
 
 NOTE: When using a custom image, you may use Azure AD authentication to access the VM image. 
+
+# 10. Setting up Azure AD for Batch usage.
+
+To set up Azure AD for Batch usage, follow the instructions provided at:
+* https://docs.microsoft.com/en-us/azure/batch/batch-aad-auth
+
+This involves the following steps:
+1. Register your application with a tenant
+2. Get the tenant ID for your Active Directory
+3. Use integrated authentication (not Service Principal)
+
+When registering your Batch App, you will have to add it as either a Web App/API or a Native App. 
+* If you choose the Web option, you will have to provide API Access Keys. 
+* If you have a Console app (or other Native app), you should choose the Native option, which does not require any API Access Keys. 
+
+When adding integrated authentication, you will have the option to select the Batch API by searching for one of the following:
+a. MicrosoftAzureBatch (no spaces)
+b. Microsoft Azure Batch (with spaces)
+c. ddbf3205-c6bd-46ae-8127-60eb93363864 (the ID for the Batch API) 
+
+As of this writing, Option B is the best way to add the Batch API, i.e. searching for Microsoft Azure Batch (with spaces). Registering your Batch application will allow you to use your custom VM image as described above.
+
+After you've registered your Batch application, you may browse the Azure Portal under Azure Active Directory, then App Registrations to see a list of registered apps.
+
+![10-azure-ad-batch](https://user-images.githubusercontent.com/779562/42062008-2307277c-7afa-11e8-8724-af02caae88a3.png)
  
 # Related resources
 
