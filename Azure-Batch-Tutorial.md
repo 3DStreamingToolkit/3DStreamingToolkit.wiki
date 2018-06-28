@@ -58,7 +58,7 @@ Log in to the Azure Portal at: https://portal.azure.com
 3. Refer to the sample settings below and replace with your own values:
 4. Run the Web App project locally or after deploying to your Azure account.
 
-```
+```json
 {
   "BatchAccountName": "REPLACE_BATCH_ACCOUNT_NAME",
   "BatchAccountKey": "REPLACE_BATCH_ACCOUNT_KEY",
@@ -80,7 +80,7 @@ Log in to the Azure Portal at: https://portal.azure.com
 3. Use the JSON sample below and replace the values to provide your own input.
 4. Call the endpoint and observe the response.
 
-```
+```json
 {
   "signalingServer": "SIGNALING_URI", // Required
   "signalingServerPort": 80, // Required
