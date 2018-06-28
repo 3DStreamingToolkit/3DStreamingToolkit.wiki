@@ -18,7 +18,12 @@ Log in to the Azure Portal at: https://portal.azure.com
  
 # 2. Create a new Virtual Network.
 
-placeholder text. 
+1. Click + "Create a resource".
+2. Search for Virtual Network and click to proceed.
+3. Complete the fields for the network's Name, Address Space, Subscription, Resource Group, Location, Subnet, Address Range, DDoS Protection Level, and any Service Endpoints. 
+4. For more information, refer to the following guide: https://docs.microsoft.com/en-us/azure/virtual-network/quick-create-portal
+
+![02-virtual-network-create](https://user-images.githubusercontent.com/779562/42053400-667801c2-7adf-11e8-8bc5-ab938cddb955.png)
  
 # 3. Deploy a Signaling Server.
 
