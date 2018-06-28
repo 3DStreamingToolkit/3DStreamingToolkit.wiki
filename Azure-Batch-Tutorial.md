@@ -10,7 +10,7 @@ This tutorial provides instructions on how to set up Azure Batch for use with th
 8.  Browse the Batch account using the Portal or Batch Explorer.
 9. Customizing your Compute Nodes.
 10. Setting up Azure AD for Batch usage.
-BONUS: Virtual Networks for Batch usage.
+11. Network Configuration for Batch usage.
 
 # 1. Log in to Azure.
 
@@ -189,7 +189,7 @@ After you've registered your Batch application, you may browse the Azure Portal 
 
 ![10-azure-ad-batch](https://user-images.githubusercontent.com/779562/42062008-2307277c-7afa-11e8-8724-af02caae88a3.png)
  
-# BONUS: Network Configuration
+11. Network Configuration for Batch usage.
 
 In the very first step, we set up a Virtual Network. In order to use it programmatically with the Batch SDK, simply set the [NetworkConfiguration.SubnetId](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.batch.networkconfiguration.subnetid?view=azure-dotnet#Microsoft_Azure_Batch_NetworkConfiguration_SubnetId) property to the Subnet Id value of your Virtual Network. You can also customize the Port/IP restrictions for your virtual network. 
 
