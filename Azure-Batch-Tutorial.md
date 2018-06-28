@@ -8,6 +8,7 @@ This tutorial provides instructions on how to set up Azure Batch for use with th
 6. Run the Web project, locally or in the cloud.
 7. Invoke the Web API endpoint BatchApi with HTTP POST.
 8.  Browse the Batch account using the Portal or Batch Explorer.
+9. Customizing your Compute Nodes.
 
 # 1. Log in to Azure.
 
@@ -95,13 +96,71 @@ Log in to the Azure Portal at: https://portal.azure.com
 
 ![07-web-api-post](https://user-images.githubusercontent.com/779562/42055254-941b6f2e-7ae4-11e8-8f19-c20687143d0f.PNG)
  
-# 8 Browse the Batch account using the Portal or Batch Explorer.
+# 8. Browse the Batch account using the Portal or Batch Explorer.
 
 1. Revisit the Azure Portal at: https://portal.azure.com
 2. Click on the Batch account you created earlier.
 3. Browse the sections to see Applications, Pools and Jobs within that Batch account.
 
 ![08-batch-pool-contents](https://user-images.githubusercontent.com/779562/42059497-abc75cd4-7af1-11e8-81e8-b306e1db591e.png) 
+
+# 9. Customizing your Compute Nodes.
+
+When you call the [CreatePool() method](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.batch.pooloperations.createpool?view=azure-dotnet) in the Batch SDK, you have several options how you want to create the Virtual Machines as Compute Nodes within your pool.
+
+![09a-azure-batch-createpool-options](https://user-images.githubusercontent.com/779562/42060961-90c86a36-7af6-11e8-96ef-c5afd4e1df25.png)
+
+* Option A: [Cloud Service Configuration](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.batch.cloudserviceconfiguration?view=azure-dotnet): Windows Servers only
+* Option B: [VM Configuration](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.batch.virtualmachineconfiguration?view=azure-dotnet): Both Windows and Linux Servers, where Batch uses Scale Sets for Linux Servers.
+
+**Option A**
+
+When using a Cloud Service Configuration, you will have to pick a virtualMachineSize (e.g. standard_d1_v2) and an osFamily (e.g. 5 for Windows Server 2016). You may find the complete list of options here:
+https://docs.microsoft.com/en-us/azure/cloud-services/cloud-services-sizes-specs
+
+Sample Code:
+```C#
+pool = batchClient.PoolOperations.CreatePool(
+    poolId: poolId,
+    targetDedicatedComputeNodes: 3, // 3 compute nodes
+    virtualMachineSize: "standard_d1_v2",  // single-core, 3.5 GB memory, 50 GB disk
+    cloudServiceConfiguration: new CloudServiceConfiguration(osFamily: "5")); // Windows Server 2016
+```
+**Option B**
+
+When using a Virtual Machine Configuration, you will get additional options to use an ImageReference, either from the Azure directory or from a custom image.
+
+* If you use an ImageReference, you will have to provide values for the Publisher, Offer, SKU and NodeAgentSkuId. The quickest way to find out these values is in the Azure portal. Simply browse your Batch account in the Azure portal and click Add Pool to see what options are available to you.
+
+```C#
+var pool = batchClient.PoolOperations.CreatePool(
+    poolId: poolId,
+    targetDedicatedComputeNodes: 1,
+    virtualMachineSize: "STANDARD_A1", 
+    virtualMachineConfiguration: new VirtualMachineConfiguration(
+        new ImageReference(
+            offer: "UbuntuServer",
+            publisher: "Canonical",
+            sku: "14.04.5-LTS"),
+        nodeAgentSkuId: "batch.node.ubuntu 14.04")
+```
+
+![09b-batch-pool-vm-options](https://user-images.githubusercontent.com/779562/42060992-ac10976e-7af6-11e8-852c-f288a78f97eb.PNG)
+
+* If you choose to use a custom image, you will have to provide a path to the custom VM image. This VM image must be in 
+the _same region and subscription as the Azure Batch account_. This makes your call to VirtualMachineConfiguration a lot simpler:
+
+```C#
+
+virtualMachineConfiguration: new VirtualMachineConfiguration(
+    new ImageReference(virtualMachineImageId: VirtualMachineImageId),
+    nodeAgentSkuId: "batch.node.windows amd64")
+
+// where VirtualMachineImageId is in the following format 
+// /subscriptions/xxxx-xxxxxx-xxxxx-xxxxxx/resourceGroups/myResourceGroup/providers/Microsoft.Compute/images/myImage
+```
+
+NOTE: When using a custom image, you may use Azure AD authentication to access the VM image. 
  
 # Related resources
 
