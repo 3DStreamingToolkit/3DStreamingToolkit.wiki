@@ -35,7 +35,13 @@ Log in to the Azure Portal at: https://portal.azure.com
  
 # 4. Create a new Azure Batch account.
 
-placeholder text. 
+1. Click + "Create a resource".
+2. Search for Batch Service and click to proceed.
+3. Complete the fields for the Batch Account's Name, Subscription, Resource Group (use existing), Location, Storage Account, Pool Allocation Mode (Batch Service or User Subscription). 
+4. For more information, refer to the upper sections of the following guide: https://docs.microsoft.com/en-us/azure/batch/quick-create-portal
+5. NOTE: you won't have to create any pools or nodes manually because we will do this programmatically using the Batch SDK.
+
+![04-batch-create](https://user-images.githubusercontent.com/779562/42054261-e0fadb2a-7ae1-11e8-8e76-e19c36a7dd0d.PNG)
  
 # 5. Clone/Download the Batch Pool web app/api project.
 
