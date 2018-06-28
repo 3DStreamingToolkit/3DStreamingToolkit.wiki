@@ -97,8 +97,17 @@ Log in to the Azure Portal at: https://portal.azure.com
  
 # 8 Browse the Batch account using the Portal or Batch Explorer.
 
-placeholder text. 
+1. Revisit the Azure Portal at: https://portal.azure.com
+2. Click on the Batch account you created earlier.
+3. Browse the sections to see Applications, Pools and Jobs within that Batch account.
+
+![08-batch-pool-contents](https://user-images.githubusercontent.com/779562/42059497-abc75cd4-7af1-11e8-81e8-b306e1db591e.png) 
  
 # Related resources
 
-placeholder text. 
+* Azure Batch website: https://azure.microsoft.com/en-us/services/batch/
+* Batch Documentation: https://docs.microsoft.com/en-us/azure/batch/
+* Azure Batch in a Virtual Network: https://docs.microsoft.com/en-us/azure/batch/batch-virtual-network
+* Batch Samples on GitHub: https://github.com/Azure/azure-batch-samples
+* Azure Code Samples: https://azure.microsoft.com/en-us/resources/samples/?service=batch&sort=0
+* Batch Pool Projects: https://github.com/shahedc/BatchPoolProjects
