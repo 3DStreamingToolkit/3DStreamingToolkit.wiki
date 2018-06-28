@@ -45,7 +45,11 @@ Log in to the Azure Portal at: https://portal.azure.com
  
 # 5. Clone/Download the Batch Pool web app/api project.
 
-placeholder text. 
+1. Refer to the Batch Pool Web App project from the following repo (TODO: subject to change after merging branch with master): https://github.com/3DStreamingToolkit/cloud-deploy/tree/function-batch/function-batch/BatchPoolWebApp
+2. Clone the repo locally and open it in Visual Studio 2017.
+3. Build the solution in Visual Studio 2017.
+
+![05-batch-pool-web-app](https://user-images.githubusercontent.com/779562/42054585-d39d8b16-7ae2-11e8-8cb6-a97c34172fb2.PNG)
  
 # 6. Run the Web API project, locally or in the cloud.
 
