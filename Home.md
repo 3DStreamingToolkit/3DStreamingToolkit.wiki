@@ -1,5 +1,7 @@
 # Welcome to the 3DStreamingToolkit wiki!
 
+![docs header](https://raw.githubusercontent.com/CatalystCode/3DStreamingToolkit/master/.github/header.png)
+
 - [Troubleshooting](https://github.com/CatalystCode/3DStreamingToolkit/wiki#troubleshooting)
 - [Background](https://github.com/CatalystCode/3DStreamingToolkit/wiki#background)
 - [SDK](https://github.com/CatalystCode/3DStreamingToolkit/wiki#sdk)
