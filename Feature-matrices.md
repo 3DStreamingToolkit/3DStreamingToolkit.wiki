@@ -11,6 +11,7 @@ Discover what features are landed across the different components and targets of
     <th>HTTPS Signalling</th>
     <th>Signalling Heartbeat</th>
     <th>OAuth24D Authentication</th>
+    <th>Transmitted TURN credentials</th>
   </tr>
   <tr>
     <td>Hololens DirectX</td>
@@ -20,6 +21,7 @@ Discover what features are landed across the different components and targets of
     <td>✔️</td>
     <td>✔️</td>
     <td>✔️</td>
+    <td>❌</td>
   </tr>
   <tr>
     <td>Hololens Unity</td>
@@ -29,9 +31,11 @@ Discover what features are landed across the different components and targets of
     <td>❌</td>
     <td>❌</td>
     <td>❌</td>
+    <td>❌</td>
   </tr>
   <tr>
     <td>Win32 DirectX</td>
+    <td>✔️</td>
     <td>✔️</td>
     <td>✔️</td>
     <td>✔️</td>
@@ -47,6 +51,7 @@ Discover what features are landed across the different components and targets of
     <td>✔️</td>
     <td>✔️</td>
     <td>❌ (unneeded, supports direct oauth2)</td>
+    <td>✔️</td>
   </tr>
 <tr>
     <td>Firefox (untested)</td>
@@ -56,6 +61,7 @@ Discover what features are landed across the different components and targets of
     <td>✔️</td>
     <td>✔️</td>
     <td>❌ (unneeded, supports direct oauth2)</td>
+    <td>✔️</td>
   </tr>
   <tr>
     <td>Edge (untested)</td>
@@ -65,6 +71,7 @@ Discover what features are landed across the different components and targets of
     <td>✔️</td>
     <td>✔️</td>
     <td>❌ (unneeded, supports direct oauth2)</td>
+    <td>❌</td>
   </tr>
   <tr>
     <td>Android Native</td>
@@ -74,6 +81,7 @@ Discover what features are landed across the different components and targets of
     <td>✔️</td>
     <td>✔️</td>
     <td>❌</td>
+    <td>❌</td>
   </tr>
   <tr>
     <td>iOS Native</td>
@@ -82,6 +90,7 @@ Discover what features are landed across the different components and targets of
     <td>✔️</td>
     <td>✔️</td>
     <td>✔️</td>
+    <td>❌</td>
     <td>❌</td>
   </tr>
 </table>
@@ -98,6 +107,7 @@ Discover what features are landed across the different components and targets of
     <th>HTTPS Signalling</th>
     <th>Signalling Heartbeat</th>
     <th>OAuth2 Authentication</th>
+    <th>Transmitting TURN credentials</th>
   </tr>
   <tr>
     <td>Win32 Directx</td>
@@ -108,6 +118,7 @@ Discover what features are landed across the different components and targets of
     <td>✔️</td>
     <td>✔️</td>
     <td>✔️(client_credentials grant)</td>
+    <td>✔️</td>
   </tr>
   <tr>
     <td>Win32 Unity</td>
@@ -115,6 +126,7 @@ Discover what features are landed across the different components and targets of
     <td>✔️</td>
     <td>✔️</td>
     <td>✔️</td>
+    <td>❌</td>
     <td>❌</td>
     <td>❌</td>
     <td>❌</td>
