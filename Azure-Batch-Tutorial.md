@@ -30,7 +30,7 @@ Log in to the Azure Portal at: https://portal.azure.com
  
 # 3. Deploy a Signaling Server.
 
-1. Refer to the Signaling Server from the following repo: https://github.com/anastasiia-zolochevska/signaling-server
+1. Refer to the Signaling Server from the following repo: https://github.com/3DStreamingToolkit/signal-3dstk
 2. Clone the repo locally if you wish to download the code.
 3. Click the "Deploy to Azure" button directly from the repo's Readme page.
 
