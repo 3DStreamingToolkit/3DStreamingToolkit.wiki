@@ -34,7 +34,7 @@ Log in to the Azure Portal at: https://portal.azure.com
 2. Clone the repo locally if you wish to download the code.
 3. Click the "Deploy to Azure" button directly from the repo's Readme page.
 
-![03-signaling-server-deploy](https://user-images.githubusercontent.com/779562/42054080-676a9d9a-7ae1-11e8-9d25-9893d261bebc.PNG)
+![03-signaling-server-deploy](https://user-images.githubusercontent.com/10086264/42473193-ef51b3d4-8391-11e8-8342-72770b5279c1.png)
  
 # 4. Create a new Azure Batch account.
 
