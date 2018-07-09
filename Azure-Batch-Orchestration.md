@@ -40,7 +40,7 @@ Below is a sample snippet of the JSON input that can be provided:
 Before you can run the Web API project and call an endpoint, you must set up the following in your Azure environment.
 1. Create a [new Virtual Network](https://docs.microsoft.com/en-us/azure/virtual-network/quick-create-portal). 
 2. Create a [new Batch account](https://docs.microsoft.com/en-us/azure/batch/batch-account-create-portal).
-3. Deploy a [Signaling Server](https://github.com/anastasiia-zolochevska/signaling-server) which will be used to route incoming client requests to a VM compute node.
+3. Deploy a [Signaling Server](https://github.com/3DStreamingToolkit/signal-3dstk) which will be used to route incoming client requests to a VM compute node.
 
 # App Settings for ASP .NET Configuration
 
