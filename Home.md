@@ -1,13 +1,13 @@
 # Welcome to the 3DStreamingToolkit wiki!
 
-![docs header](https://raw.githubusercontent.com/CatalystCode/3DStreamingToolkit/master/.github/header.png)
+![docs header](https://raw.githubusercontent.com/3DStreamingToolkit/3DStreamingToolkit/master/.github/header.png)
 
-- [Troubleshooting](https://github.com/CatalystCode/3DStreamingToolkit/wiki#troubleshooting)
-- [Background](https://github.com/CatalystCode/3DStreamingToolkit/wiki#background)
-- [SDK](https://github.com/CatalystCode/3DStreamingToolkit/wiki#sdk)
-- [Developer Resources](https://github.com/CatalystCode/3DStreamingToolkit/wiki#developer-resources)
-- [Services Setup](https://github.com/CatalystCode/3DStreamingToolkit/wiki#services-setup)
-- [Samples](https://github.com/CatalystCode/3DStreamingToolkit/wiki#samples)
+- [Troubleshooting](https://github.com/3DStreamingToolkit/3DStreamingToolkit/wiki#troubleshooting)
+- [Background](https://github.com/3DStreamingToolkit/3DStreamingToolkit/wiki#background)
+- [SDK](https://github.com/3DStreamingToolkit/3DStreamingToolkit/wiki#sdk)
+- [Developer Resources](https://github.com/3DStreamingToolkit/3DStreamingToolkit/wiki#developer-resources)
+- [Services Setup](https://github.com/3DStreamingToolkit/3DStreamingToolkit/wiki#services-setup)
+- [Samples](https://github.com/3DStreamingToolkit/3DStreamingToolkit/wiki#samples)
 
 ## Troubleshooting
 Please check out our [[FAQ]] guide for help with troubleshooting. 
