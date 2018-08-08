@@ -32,6 +32,8 @@ Please check out our [[FAQ]] guide for help with troubleshooting.
 
 [[Grabbing and Distributing Binaries]]
 
+[[Rendering Service Configuration]]
+
 ## Services Setup
 [[Signaling Service]]
 
