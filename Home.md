@@ -26,13 +26,13 @@ Please check out our [[FAQ]] guide for help with troubleshooting.
 ## Developer Resources 
 [[Configuring Authentication]]
 
+[[Configuring Rendering Service]]
+
 [[Building WebRTC from source]]
 
 [[JSON Config Files]]
 
 [[Grabbing and Distributing Binaries]]
-
-[[Rendering Service Configuration]]
 
 ## Services Setup
 [[Signaling Service]]
