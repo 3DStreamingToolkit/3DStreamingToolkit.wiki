@@ -20,3 +20,15 @@ A normal rendering loop would look like:
 4. Render scene to the camera back buffer.
 5. Present frame (the frame being presented was created in step 1).
 
+For remote rendering scenario, the rendering loop involves both HoloLens and the rendering machine:
+1. **[HoloLens]** Create a new holographic frame.
+2. **[HoloLens]** From its current prediction, get view and projection matrices for the left/right cameras (these values will change with every frame).
+3. **[HoloLens]** Send the view and projection matrices to the rendering machine.
+4. **[Rendering machine]** Receive the view and projection matrices from the HoloLens.
+5. **[Rendering machine]** Send the above matrices to vertex shader for mvp matrix calculation.
+6. **[Rendering machine]** Render scene to texture (this is a side-by-side texture for stereo rendering).
+7. **[Rendering machine]** Send the above texture to the HoloLens.
+8. **[HoloLens]** Receive the texture data from the rendering machine.
+9. **[HoloLens]** Use [orthographic projection](https://en.wikipedia.org/wiki/Orthographic_projection) in vertex shader since the received texture is a flat image.
+10.**[HoloLens]** Render the received texture to the camera back buffer.
+11.**[HoloLens]** Present frame (the frame being presented was created in step 1).
