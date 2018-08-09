@@ -43,7 +43,9 @@ Please check out our [[FAQ]] guide for help with troubleshooting.
 
 [[Desktop Client]]
 
-[[Unity Hololens Client]]
+[[Unity HoloLens Client]]
+
+[[DirectX HoloLens Client]]
 
 [[DirectX Spinning Cube Server]]
 
