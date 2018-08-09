@@ -37,4 +37,4 @@ In order to reduce latency and increase performance, the whole process needs to 
 
 Each holographic frame has a [PerceptionTimestamp](https://docs.microsoft.com/en-us/uwp/api/windows.perception.perceptiontimestamp), which affects how the frame is presented with prediction. Using this value, we can create more than one holographic frame and store them in a list. By doing this, the latest info of view and projection matrices are always being sent to the rendering machine and there is no need to wait for one frame to finish rendering.
 
-On the rendering machine, the scene is rendered every time there is a new input from HoloLens and then the texture data is sent to the HoloLens. On the HoloLens side, after receiving the texture data including the perception timestamp, we can find the corresponding holographic frame in the list and update it.
+On the rendering machine, the scene is rendered every time there is a new input from HoloLens and then the texture data is sent to the HoloLens. On the HoloLens side, after receiving the texture data including the perception timestamp, we can find the corresponding holographic frame in the list and render.
